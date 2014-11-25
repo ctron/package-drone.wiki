@@ -3,8 +3,10 @@ In short you have to:
 * Install MariaDB/MySQL
  * Create a new database
  * Create a new user and grant all access to the database
- * Execute `create.sql` as this new user
+ * Execute [create.sql](https://github.com/ctron/package-drone/blob/master/de.dentrassi.pm.storage.jpa/create.sql) as this new user
 * Unzip `package-drone-server.zip`
 * Run `java -jar plugins/org.eclipse.equinox.launcher_*.jar`
 * Direct your browser to <http://localhost:8080/server>
+* Enter database information
+ * URI - For MySQL - `jdbc:mysql://localhost/database-name`
 * Dance the [skeleton dance](https://www.youtube.com/watch?v=wbTTyacCO5c)
