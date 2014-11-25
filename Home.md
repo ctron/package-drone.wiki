@@ -1,3 +1,3 @@
 Welcome to the package-drone wiki!
 
-* Setup
+* [Setup](https://github.com/ctron/package-drone/wiki/Setup)
