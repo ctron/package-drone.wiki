@@ -1,7 +1,7 @@
-How to use "Package Drone"
-=========================
+First of all, have a look at the test projects in the [repository](https://github.com/ctron/package-drone) (the ones starting with "test.")
 
-First of all, have a look at the test projects (the ones starting with "test.")
+Basic Concepts
+=========================
 
 Channels
 -----------------------
@@ -29,8 +29,9 @@ At the moment there are the following channel aspects available:
 
  * Hasher - Provides a meta data extractor which generates MD5, SHA1, SHA256 and SHA512. Provides virtual artifacts for all stored artifacts with the name <artifact-name>.md5, containing only the MD5 sum in hex
  * Mime - Extract the mime type of the artifact
- * OSGi - Extract OSGi bundle and Eclipse feature information, 
+ * OSGi - Extract OSGi bundle and Eclipse feature information
  * Tycho Cleaner - Block uploading of maven tycho meta data an artifact files for P2
+ * P2 Repository - This aspect will identify metadata information which can be used for creating a P2 respository view
 
 Technical realization
 ###
