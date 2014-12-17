@@ -48,7 +48,7 @@ Note that a new artifact can only be created if all configured aspects are avail
 Adaptors
 -----------------------
 
-Adaptors allow access to the repository beside the standard web UI on <http://localhost:8080/server>.
+Adaptors allow access to the repository beside the standard web UI on <http://localhost:8080/>.
 
 P2
 ###
