@@ -8,6 +8,8 @@ The idea is to make provides extension modules to let you upload all kinds of so
 
 * [Features](https://github.com/ctron/package-drone/blob/master/README.md#what-it-currently-can-do)
 * [Use cases](https://github.com/ctron/package-drone/wiki/UseCases)
-* [Setup](https://github.com/ctron/package-drone/wiki/Setup)
+* Installation
+** [Setup](https://github.com/ctron/package-drone/wiki/Setup)
+** [Install on Ubuntu](https://github.com/ctron/package-drone/wiki/Install-on-Ubuntu)
 * [Development](https://github.com/ctron/package-drone/wiki/Development)
 * [Using](https://github.com/ctron/package-drone/wiki/Using)
