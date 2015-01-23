@@ -6,6 +6,8 @@ Installing Java 8 on Ubuntu 14.04 is quite a mess. There is one way to do this l
 
 Hopefully there will be easier ways in the future.
 
+*Note:* Ubuntu 14.10 comes with `openjdk-8`. However package drone is not tested on this platform up to now.
+
 ## Add repository
 
 This step is only required once. It will add the APT repository to your system.
