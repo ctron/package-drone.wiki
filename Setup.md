@@ -20,6 +20,18 @@ Log on, as an administrator, to you MySQL database using the command line tool `
 CREATE USER 'pd'@'localhost' IDENTIFIED BY 'pdpass';
 GRANT ALL ON pd.* TO 'pd'@'localhost';
 ```
+
+Or when using Docker (with the default bridge on 172.17.0.0):
+
+```
+CREATE USER 'pd'@'172.17.0.0/255.255.0.0' IDENTIFIED BY 'pdpass';
+GRANT ALL ON pd.* TO 'pd'@'172.17.0.0/255.255.0.0';
+```
+
+*Note:* When you are using docker or a database instance on a remote host, you might need to set 'bind-address = 0.0.0.0` in the file `/etc/mysql/my.cnf` and *restart* mysql.
+
+*Note:* In most cases you start the `mysql` command line tool with `mysql -u root -p`
+
 # Configure the database connection
 
 Direct your browser to <http://localhost:8080/>. Unless the database connection is already configured, this will always redirect to you the setup page. Select the JDBC driver you which to use (at the moment this is only MySQL, unless you added a different OSGi capable JDBC driver).
