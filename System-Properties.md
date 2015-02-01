@@ -1,0 +1,7 @@
+Package Drone uses the following system properties:
+
+| Name | Type | Default | Description
+|------|------|---------|---------------
+| package.drone.admin.user | String | `admin` | The name of the admin user
+| package.drone.admin.disabled | boolean | false | Disable the admin user altogether
+| package.drone.admin.announce.file | File | ~/.drone-admin-token | The name of the file were the admin token will be written. The directory has to exist and the file will be overwritten on every start.
