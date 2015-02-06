@@ -112,6 +112,16 @@ Run as root:
 
 The first time it will ask you if you want to import the GPG used for signing Package Drone. You need to answer "yes" or disable the GPG check instead.
 
+## Firewall
+
+In CentOS 7 the firewall is automatically configured to open the required port.
+
+In CentOS 6 the firewall must be manually configured to open port 8080. This can be done by executing the following command as root:
+
+```
+lokkit -q -p 8080:tcp
+```
+
 ## Uninstalling
 
 In order to uninstall Package Drone issue the following command:
