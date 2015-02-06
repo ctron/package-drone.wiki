@@ -6,6 +6,8 @@ For example it can be used to upload OSGi JAR files using Maven, which are then 
 
 The idea is to make provides extension modules to let you upload all kinds of software artifacts and serve them as all kinds of repository systems. Upload ".deb" files and serve an "apt" repository. Upload OSGi jars using Maven Tycho and create a valid Maven 2 repository. Define "mirrored" artifacts from Maven Central and serve them as P2 repository artifacts automatically. Just think what you do with all that ;-)
 
+See a live system: http://thedrone.packagedrone.org
+
 * [Features](https://github.com/ctron/package-drone/blob/master/README.md#what-it-currently-can-do)
 * [Installation](https://github.com/ctron/package-drone/wiki/Installation)
  * [Manual Installation](https://github.com/ctron/package-drone/wiki/Manual-Installation)
