@@ -66,7 +66,7 @@ Uninstall package drone:
 sudo dpkg --purge package-drone-server
 ```
 
-# CentOS 7
+# CentOS 6 / 7
 
 ## Install Java 8
 
@@ -80,16 +80,28 @@ Adding a dependency impossible that way, since it would force one to reference a
 
 This step is only required once. It will add the YUM repository to your system.
 
-Create a new file `/etc/yum.repos.d/pdrone.repo`:
+Create a new file `/etc/yum.repos.d/pdrone.repo`.
+
+For CentOS 7:
 ```
 [PackageDrone]
 name=Package Drone Repository
-baseurl=http://repo.dentrassi.de/yum
+baseurl=http://repo.dentrassi.de/yum/centos/7
 enabled=1
 gpgcheck=1
 gpgkey=http://repo.dentrassi.de/PD-GPG-KEY
 ```
 
+
+For CentOS 6:
+```
+[PackageDrone]
+name=Package Drone Repository
+baseurl=http://repo.dentrassi.de/yum/centos/6
+enabled=1
+gpgcheck=1
+gpgkey=http://repo.dentrassi.de/PD-GPG-KEY
+```
 ## Install package
 
 Run as root:
