@@ -6,6 +6,69 @@ However the actual server for testing and running Package Drone is in our primar
 
 So as long as you go with MySQL, everything should be fine.
 
+## Global Settings
+
+There are a few global settings which you have to check.
+
+Most settings will go into the file `my.cnf` which, depending in your distribution, can be located at `/etc/mysql/my.cnf` or `/etc/my.cnf`. Or maybe even at a different place.
+
+Also see:
+ * https://dev.mysql.com/doc/refman/5.5/en/option-files.html
+
+*Note:* Be sure to restart the MySQL server after making any changes.
+
+### Maximum Allowed Packet Size
+
+The MySQL server limits the size of packets which are send from the client to the server. The MySQL communication protocol assumes that a single SQL statement has to fit into one such packet. However, when you store BLOBs, and since the protocol does not stream that data, but encapsulates it into a packet, the packet size has to be increased to the biggest BLOB you want to store.
+
+In the file `my.cnf` ensure that you have set:
+
+```
+[mysqld]
+max_allowed_packet=1073741824
+```
+
+Also see:
+ * https://dev.mysql.com/doc/refman/5.5/en/packet-too-large.html
+ * https://dev.mysql.com/doc/refman/5.5/en/server-system-variables.html#sysvar_max_allowed_packet
+
+### Default to "InnoDB"
+
+Older versions of MySQL default to "MyISAM" as their internal storage engine. MySQL 5.1 and CentOS6/RHEL6 has this default for example.
+
+However, Package Drone requires foreign keys, with the `CASCADE ON DELETE` option. Which is not supported by "MyISAM" but works with "InnoDB" as a storage engine.
+
+To check which storage engine is the default you can execute the following SQL command (using the command line tool `mysql`):
+
+```
+mysql> show engines;
++------------+---------+------------------------------------------------------------+--------------+------+------------+
+| Engine     | Support | Comment                                                    | Transactions | XA   | Savepoints |
++------------+---------+------------------------------------------------------------+--------------+------+------------+
+| MRG_MYISAM | YES     | Collection of identical MyISAM tables                      | NO           | NO   | NO         |
+| CSV        | YES     | CSV storage engine                                         | NO           | NO   | NO         |
+| MyISAM     | YES     | Default engine as of MySQL 3.23 with great performance     | NO           | NO   | NO         |
+| InnoDB     | DEFAULT | Supports transactions, row-level locking, and foreign keys | YES          | YES  | YES        |
+| MEMORY     | YES     | Hash based, stored in memory, useful for temporary tables  | NO           | NO   | NO         |
++------------+---------+------------------------------------------------------------+--------------+------+------------+
+5 rows in set (0.00 sec)
+```
+
+Depending of your database setup this result might look different. Important is, that you have a storage engine called `InnoDB` and that its support is set to `DEFAULT`.
+
+If it is not set to `DEFAULT` you can put the following line in you `my.cnf` configuration file:
+
+```
+[mysqld]
+default-storage-engine=INNODB
+```
+
+Some older MySQL versions might require the following option name:
+```
+[mysqld]
+storage-engine=INNODB
+```
+
 ## Create a new database
 
 ```
