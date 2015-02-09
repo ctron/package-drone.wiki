@@ -69,6 +69,10 @@ Some older MySQL versions might require the following option name:
 storage-engine=INNODB
 ```
 
+Also see:
+ * https://dev.mysql.com/doc/refman/5.5/en/server-system-variables.html#sysvar_default_storage_engine
+ * https://dev.mysql.com/doc/refman/5.1/en/server-system-variables.html#sysvar_storage_engine
+
 ## Create a new database
 
 ```
