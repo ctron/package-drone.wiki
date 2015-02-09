@@ -23,9 +23,14 @@ This page lists a few use cases and how to implement them with Package Drone
  * P2 Repository
  * OSGi
  * P2 Metadata Generator
+ * Eclipse Source Bundle
 * Add a P2 virtual feature artifact
 * Configure maven to deploy to http://yourserver:8080/m2/<channel-id>
 * Consume the repository from the URL http://yourserver:8080/p2/<channel-id>
+
+If you deploy the source attachments with you OSGi bundles, then Package Drone will automatically attach them as sub-artifacts and create Eclipse source bundles.
+
+
 
 ## Download from somewhere - use with P2
 
