@@ -16,6 +16,27 @@ Also see:
  * https://dev.mysql.com/doc/refman/5.5/en/option-files.html
 
 *Note:* Be sure to restart the MySQL server after making any changes.
+*Note:* The configuration file `my.cnf` also holds configurations for the local MySQL client. However the client is configured under a different section (`[client]`). Be sure not to mix this up with the MySQL server section (`[mysqld]` in most cases).
+
+### Allow TCP connections
+
+The JDBC MySQL driver does require access to the database via a TCP connection. So your MySQL database server has to be configured to allow access using TCP and to also actually listen to incoming TCP connections.
+
+This is mainly controlled by the property `bind-address` in the section `[mysqld]` (for MySQL 5.6.1+) and the command line argument (`--bind-address`).
+
+The default port of the JDBC driver is `3306`, which is also the default MySQL/MariaDB port. It can be set in the section `[mysqld]` using `port = 3306`.
+
+If you are unsure how to configure MySQL, it might be best to search the net ...
+
+In short:
+
+* If you have MySQL 5.6.1+ or MariaDB set the parameter `bind-address` in the section `[mysqld]` to `127.0.0.1` in order to accept connections from `localhost`
+* If you have MySQL 5.1.x on RHEL6/CentOS 6, the setting `bind-address` seems to work, although this is an older MySQL version.
+
+Also see:
+
+ * https://dev.mysql.com/doc/refman/5.6/en/server-system-variables.html#sysvar_bind_address
+ * https://dev.mysql.com/doc/refman/5.1/en/server-options.html#option_mysqld_bind-address
 
 ### Maximum Allowed Packet Size
 
