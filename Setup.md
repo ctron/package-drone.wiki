@@ -138,6 +138,23 @@ In order to do this, package drone needs an SMTP server which actually delivers 
 
 After setting up the database link, go to "Administration" -> "Mail" and enter your SMTP connectivity information (host, username, password, etc...). When the service is configured, you can also try and send a test mail.
 
+# Create a "manager" user
+
+Currently Package Drone has a rather limited role based security concept. There are two types of roles:
+
+<dl>
+<dt>ADMIN</dt>
+<dd>A role which allows the user to configure the system internals and create and modify users.</dd>
+<dt>MANAGER</dt>
+<dd>A role which allows the user to configure and manipulate channels, artifacts and related configuration.</dd>
+</dl>
+
+The internal admin account *does not* have the `MANAGER` role. So you will need to create at least one user. The `admin` user can create an additional user and grant the `MANAGER` role.
+
+Also can the `admin` user configure if the self-registration process is enabled or not. However, self-registered users do not have any role set. And any user with the `ADMIN` role can grant them `MANAGER` access.
+
+So in order to have a user which can work with Package Drone, you have to create a user and assign the `MANAGER` role. Otherwise you will not be able to create channels or configure artifact related settings.
+
 # Creating channels
 
 See [Using](https://github.com/ctron/package-drone/wiki/Using).
