@@ -153,7 +153,7 @@ The internal admin account *does not* have the `MANAGER` role. So you will need 
 
 Also can the `admin` user configure if the self-registration process is enabled or not. However, self-registered users do not have any role set. And any user with the `ADMIN` role can grant them `MANAGER` access.
 
-So in order to have a user which can work with Package Drone, you have to create a user and assign the `MANAGER` role. Otherwise you will not be able to create channels or configure artifact related settings.
+*So in order to have a user which can work with Package Drone, you have to create a user and assign the `MANAGER` role. Otherwise you will not be able to create channels or configure artifact related settings.*
 
 # Creating channels
 
