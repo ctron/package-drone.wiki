@@ -5,7 +5,7 @@ There is an instance available on Docker Hub: https://registry.hub.docker.com/u/
 # Starting docker instance
 
 ```
-docker run -p 8080:8080 ctron/package-drone:latest
+docker run -p 8080:8080 -a stdin -a stdout -a stderr -i -t ctron/package-drone:latest
 ```
 
 # Database
