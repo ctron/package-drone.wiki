@@ -10,7 +10,7 @@ This page lists a few use cases and how to implement them with Package Drone
  * Mime
  * P2 Repository
  * OSGi
-* Configure maven to deploy to `http://yourserver:8080/m2/<channel-id>`
+* Configure maven to deploy to `http://yourserver:8080/maven/<channel-id>`
  * Only deploy the features and bundles, not the P2 repository itself
 * Consume the repository from the URL `http://yourserver:8080/p2/<channel-id>`
 
@@ -25,7 +25,7 @@ This page lists a few use cases and how to implement them with Package Drone
  * P2 Metadata Generator
  * Eclipse Source Bundle
 * Add a P2 virtual feature artifact
-* Configure maven to deploy to `http://yourserver:8080/m2/<channel-id>`
+* Configure maven to deploy to `http://yourserver:8080/maven/<channel-id>`
 * Consume the repository from the URL `http://yourserver:8080/p2/<channel-id>`
 
 If you deploy the source attachments with you OSGi bundles, then Package Drone will automatically attach them as sub-artifacts and create Eclipse source bundles.
@@ -55,5 +55,5 @@ If you deploy the source attachments with you OSGi bundles, then Package Drone w
  * Mime
  * OSGi
  * Tycho Cleaner
-* Configure maven to deploy to `http://yourserver:8080/m2/<channel-id>`
+* Configure maven to deploy to `http://yourserver:8080/maven/<channel-id>`
 * Consume the repository from the URL `http://yourserver:8080/r5/<channel-id>`
