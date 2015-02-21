@@ -62,4 +62,11 @@ If you deploy the source attachments with you OSGi bundles, then Package Drone w
  * Configure to use "deploy" as username and the deploy key as password
 * Consume the repository from the URL `http://yourserver:8080/r5/<channel-id>`
 
-## 
+## Create an APT repository
+
+* Create a new channel
+* Add the following aspects
+ * Debian
+ * APT Repository
+* Upload the ".deb" files to this channel
+* Configure APT to use `deb http://yourserver:8080/apt/<channel-id> stable main`
