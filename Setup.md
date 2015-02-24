@@ -176,6 +176,8 @@ Also can the `admin` user configure if the self-registration process is enabled 
 
 *So in order to have a user which can work with Package Drone, you have to create a user and assign the `MANAGER` role. Otherwise you will not be able to create channels or configure artifact related settings.*
 
+In order to assign the MANAGER or ADMIN role edit the user details. Enter the role name (case sensitive) into the entry box and press the + (plus) button. Save the changes afterwards by pressing "Submit".
+
 # Creating channels
 
 See [Using](https://github.com/ctron/package-drone/wiki/Using).
