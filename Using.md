@@ -59,10 +59,27 @@ Stores uploaded files in the channel and attaches some metadata like group id, a
 # An example
 
 * Create a new channel
-* Add the "Hasher" aspect
+* Add the following aspects
+ * Hasher
+ * Mime
+ * OSGi
+ * P2 Repository
 * Edit the channel an name it "test"
+* Create and assign at least one Deploy group and key
 
 ## Configure Maven Tycho
+
+Configure maven to use the deploy credentials (`settings.xml`):
+
+```
+…
+<server>
+  <id>test</id>
+  <username>deploy</username>
+  <password><!-- your deploy key here--></password>
+</server>
+…
+```
 
 Deploy your bundles and features (not repositories or products) using:
 
