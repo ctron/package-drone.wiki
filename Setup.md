@@ -149,7 +149,7 @@ If you need to create of upgrade the database structure you will get an button f
 
 **Note**: Before doing things like this, it is best to have a backup of your data ready!
 
-**Note**: If you need to create the database schema manually,e xecute the file [create.sql](https://github.com/ctron/package-drone/blob/master/de.dentrassi.pm.database/sql/create.sql) using the `mysql` command line tool.
+**Note**: If you need to create the database schema manually, execute the file [create.sql](https://github.com/ctron/package-drone/blob/master/de.dentrassi.pm.database/sql/create.sql) using the `mysql` command line tool.
 
 # Setting up the mail service
 
