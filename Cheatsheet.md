@@ -91,7 +91,23 @@ This will not only import the bundle JAR and create a P2 repository, but also co
 
 * Create a new channel
 * Add the following aspects
+ * Mime
+ * Hasher
  * Debian
  * APT Repository
 * Upload the ".deb" files to this channel
 * Configure APT to use `deb http://yourserver:8080/apt/<channel-id> stable main`
+
+## Process P2 repository ZIP
+
+* Create a new channel
+* Add the following aspects
+ * Mime
+ * Hasher
+* Configure Maven Tycho to deploy the P2 repository zip to that channel
+* Access the zipped P2 repository
+ * By artifact ID: http://yourserver:8080/unzip/artifact/<artifactId>
+ * Newest artifact by name: http://yourserver:8080/unzip/newestByName/<channelIdOrName>/<name>
+ * Newest artifact: http://yourserver:8080/unzip/newest/<channelIdOrName>
+
+So if the P2 repository is named "p2repo.zip", the channel is named "test" and you just always want the newest repository use: http://yourserver:8080/unzip/newestByName/test/p2repo.zip as P2 repository URL.
