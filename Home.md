@@ -17,3 +17,4 @@ See a live system: http://thedrone.packagedrone.org
 * [Using](https://github.com/ctron/package-drone/wiki/Using)
 * [FAQ](https://github.com/ctron/package-drone/wiki/FAQ)
 * [Development](https://github.com/ctron/package-drone/wiki/Development)
+* [Help Wanted](https://github.com/ctron/package-drone/issues?q=is%3Aopen+is%3Aissue+label%3A%22help+wanted%22)
