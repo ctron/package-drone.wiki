@@ -12,6 +12,7 @@ The Unzip Adapter of course needs to known which artifact you are referring to. 
 
 * By artifact ID (`artifact`)
 * The newest artifact in a channel (`newest`)
+* The newest ZIP artifact in a channel (`newestZip`)
 * The newest artifact in a channel with a specific name (`newestByName`)
 
 Each time the URL is constructed a bit differently, since different parameters are required. However every thing is encoded in the path of the URL. No query parameters are used.
@@ -41,6 +42,10 @@ Assuming that the name of the channel is `channel1` the URL for the same file (`
 ```
 http://yourserver/unzip/newest/channel1/META-INF/MANIFEST.MF
 ```
+
+## Newest ZIP
+
+This works like `newest` but only considers artifacts which appear to be a ZIP file. This is either the extension `.zip` on the arifact name, or the mime type `application/zip` detected by the Mime Channel Aspect.
 
 ## Newest by name
 
