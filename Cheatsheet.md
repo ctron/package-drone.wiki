@@ -98,7 +98,7 @@ This will not only import the bundle JAR and create a P2 repository, but also co
 * Upload the ".deb" files to this channel
 * Configure APT to use `deb http://yourserver:8080/apt/<channel-id> stable main`
 
-## Process P2 repository ZIP
+## Access P2 repository ZIP
 
 * Create a new channel
 * Add the following aspects
@@ -110,4 +110,22 @@ This will not only import the bundle JAR and create a P2 repository, but also co
  * Newest artifact by name: http://yourserver:8080/unzip/newestByName/<channelIdOrName>/<name>
  * Newest artifact: http://yourserver:8080/unzip/newest/<channelIdOrName>
 
-So if the P2 repository is named "p2repo.zip", the channel is named "test" and you just always want the newest repository use: http://yourserver:8080/unzip/newestByName/test/p2repo.zip as P2 repository URL.
+So if the P2 repository is named "p2repo.zip", the channel is named "test" and you just always want the newest repository use: `http://yourserver:8080/unzip/newestByName/test/p2repo.zip` as P2 repository URL.
+
+See also [the book](http://doc.packagedrone.org/book/unzip_adapter.xhtml) for other ways of selecting an artifact with the unzip plugin.
+
+## Unpack zipped P2 repository
+
+Beside using the Unzip adapter, it is also possible to extract the bundles and features of a zipped P2 repository and let Package Drone create virtual artifacts. This will simply put virtual child artifacts below the repository artifact, which then are processed as if they were uploaded. OSGi meta data can be extracted and P2 or R5 meta data can be generated as well.
+
+So the difference to the Unzip Adapter is that the artifacts are available for all features of Package Drone. It is also possible to upload two repository ZIPs and let Package Drone create P2 categories, referencing the correct categories and features.
+
+* Create a new channel
+* Add the following aspects
+ * Mime
+ * Hasher
+ * OSGi
+ * P2 Meta Data
+ * P2 Repository
+* Upload the zipped P2 repository (using maven, manually or import)
+* Consume the repository from the URL `http://yourserver:8080/p2/<channel-id>`
