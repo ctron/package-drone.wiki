@@ -81,6 +81,6 @@ This should lead to a password prompt, and after successful login it should look
     
     pd=>
 
-Congratilations, your database is ready to be utilized!
+Congratulations, your database is ready to be utilized!
 
 Please continue with the [Setup](https://github.com/ctron/package-drone/wiki/Setup)
