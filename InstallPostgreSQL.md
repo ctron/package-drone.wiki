@@ -32,3 +32,14 @@ Here we have to add an additional line, which should look like this:
     host    pd             pd             0.0.0.0/0           md5
 
 This will allow a user "pd" to access the database "pd" from anywhere on the network.
+
+Now we have to restart the postgres server, this again depends on the distribution you are using. Either
+
+    sudo /etc/init.d/postgresql restart
+
+or
+
+    sudo systemctl stop postgresql
+    sudo systemctl start postgresql
+
+should probably work.
