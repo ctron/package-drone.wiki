@@ -23,7 +23,7 @@ The password of the admin user is created when the system starts up. It is print
 
 Select the JDBC driver you which to use (at the moment this is only MySQL, unless you added a different OSGi capable JDBC driver).
 
-Enter the database URI, username and password and save the information. For this example the database URI would be `jdbc:mysql://localhost/pd`.
+Enter the database URI, username and password and save the information. For this example the database URI would be `jdbc:mysql://localhost/pd` (if you are using postgresql, this would be `jdbc:postgresql://localhost/pd`).
 
 Once the correct information was saved, the navigation menu will show additional menu entry and will no longer redirect you to the setup page.
 
