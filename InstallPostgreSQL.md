@@ -13,10 +13,16 @@ Two files have to be edited to allow it to work: postgresql.conf and pg_hba.conf
 * Debian and Derivates (Ubuntu): /etc/postgresql/[version]/main/*.conf
 * other Distributions: /var/lib/pgsql/data/*.conf
 
+For this description we will enable access of the "pd" user for the whole network. This might not be a good idea depending on your security requirements.
+
 ### postgresql.conf
 
-Under the heading "CONNECTIONS AND AUTHENTICATION" uncomment the line which starts with reads:
+Under the heading "CONNECTIONS AND AUTHENTICATION" uncomment the line which reads:
 
     # listen_addresses = 'localhost'
+
+and change it that way
+
+    listen_addresses = '*'
 
 ### pg_hba.conf
