@@ -7,3 +7,7 @@ In order to work on Package Drone you will need to:
 * Open the file `runtime/runtime.target`
 * Press "Set as target platform" (upper right corner)
 * Launch "Jetty" from the "Run Configurations"
+
+Additional steps when you want to edit code:
+
+* Install the Java Code formatter definition [parent/settings/eclipse_formatter.xml](https://github.com/ctron/package-drone/blob/master/parent/settings/eclipse_formatter.xml)
