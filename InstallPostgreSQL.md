@@ -43,3 +43,23 @@ or
     sudo systemctl start postgresql
 
 should probably work.
+
+## Creating the user and the database
+
+### Create the user
+
+Switch to the postgres user:
+
+    sudo su - postgres
+
+Now start the client and connect to the default database:
+
+    psql
+
+Create the user:
+
+    CREATE USER pd WITH PASSWORD '<choose a database password>';
+
+Create the database, owned by the user above:
+
+    CREATE DATABASE pd OWNER pd;
