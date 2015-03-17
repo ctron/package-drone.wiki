@@ -16,6 +16,7 @@ Two files have to be edited to allow it to work: postgresql.conf and pg_hba.conf
 ### postgresql.conf
 
 Under the heading "CONNECTIONS AND AUTHENTICATION" uncomment the line which starts with reads:
-    "# listen_addresses = 'localhost'"
+
+    # listen_addresses = 'localhost'
 
 ### pg_hba.conf
