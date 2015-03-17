@@ -4,12 +4,18 @@ Internally, JPA using Eclipse Link, and Gemini JPA is used. This requires the us
 
 To learn more how to install PostgreSQL, have a look at the [PostgreSQL wiki](https://wiki.postgresql.org/wiki/Detailed_installation_guides). This guide assumes that PostgreSQL is installed as is on a standard Linux installation.
 
-# PostgreSQL config files
+## PostgreSQL config files
 
 To enable the JDBC driver access to the PostgreSQL server, access via TCP has to be allowed. This can be restricted by user and host (network).
 
-Two files have to be edited to allow it to work.
+Two files have to be edited to allow it to work: postgresql.conf and pg_hba.conf. Unfortunately the location is different depending on the distribution:
 
-## postgresql.conf
+* Debian and Derivates (Ubuntu): /etc/postgresql/[version]/main/*.conf
+* other Distributions: /var/lib/pgsql/data/*.conf
 
-## pg_hba.conf
+### postgresql.conf
+
+Under the heading "CONNECTIONS AND AUTHENTICATION" uncomment the line which starts with reads:
+    "# listen_addresses = 'localhost'"
+
+### pg_hba.conf
