@@ -120,4 +120,4 @@ GRANT ALL ON pd.* TO 'pd'@'172.17.0.0/255.255.0.0';
 
 *Note:* In most cases you start the `mysql` command line tool with `mysql -u root -p`
 
-Please continue with the [Setup]
+Please continue with the [Setup](https://github.com/ctron/package-drone/wiki/Setup)
