@@ -11,3 +11,22 @@ In order to work on Package Drone you will need to:
 Additional steps when you want to edit code:
 
 * Install the Java Code formatter definition [parent/settings/eclipse_formatter.xml](https://github.com/ctron/package-drone/blob/master/parent/settings/eclipse_formatter.xml)
+
+**Note:** The development on Windows is theoretically possible, unfortunately there is an error when accessing certain JSP files. We haven't found out yet what the cause is, so any help would be appreciated.
+
+    org.apache.jasper.JasperException: Unable to compile class for JSP: 
+    
+    An error occurred at line: [24] in the generated java file: [C:\Users\jrose\AppData\Local\Temp\jetty-0.0.0.0-8080-de.dentrassi.osgi.web.servlet-_-any-8666370529661991822.dir\jsp\org\apache\jsp\bundle\_129\WEB_002dINF\views\channel\tree_jsp.java]
+    de.dentrassi.pm.storage.web.tags cannot be resolved to a type
+    
+    An error occurred at line: [27] in the generated java file: [C:\Users\jrose\AppData\Local\Temp\jetty-0.0.0.0-8080-de.dentrassi.osgi.web.servlet-_-any-8666370529661991822.dir\jsp\org\apache\jsp\bundle\_129\WEB_002dINF\views\channel\tree_jsp.java]
+    de.dentrassi.pm.storage.web.tags cannot be resolved to a type
+    
+    Stacktrace:
+    	at org.apache.jasper.compiler.DefaultErrorHandler.javacError(DefaultErrorHandler.java:103)
+    	at org.apache.jasper.compiler.ErrorDispatcher.javacError(ErrorDispatcher.java:199)
+    	at org.apache.jasper.compiler.JDTCompiler.generateClass(JDTCompiler.java:446)
+    	at org.apache.jasper.compiler.Compiler.compile(Compiler.java:361)
+    	at org.apache.jasper.compiler.Compiler.compile(Compiler.java:336)
+    	at org.apache.jasper.compiler.Compiler.compile(Compiler.java:323)
+    	at org.apache.jasper.JspCompilationContext.compile(JspCompilationContext.java:564)
