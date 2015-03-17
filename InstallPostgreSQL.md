@@ -63,3 +63,24 @@ Create the user:
 Create the database, owned by the user above:
 
     CREATE DATABASE pd OWNER pd;
+
+To check if this really works, leave the client:
+
+    \q
+
+And test the connection:
+
+    psql -h localhost -U pd
+
+This should lead to a password prompt, and after successful login it should look like this:
+
+    Password for user pd: 
+    psql (9.3.6)
+    SSL connection (cipher: DHE-RSA-AES256-SHA, bits: 256)
+    Type "help" for help.
+    
+    pd=>
+
+Congratilations, your database is ready to be utilized!
+
+Please continue with the [Setup](https://github.com/ctron/package-drone/wiki/Setup)
