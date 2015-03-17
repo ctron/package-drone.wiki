@@ -26,3 +26,9 @@ and change it that way
     listen_addresses = '*'
 
 ### pg_hba.conf
+
+Here we have to add an additional line, which should look like this:
+
+    host    pd             pd             0.0.0.0/0           md5
+
+This will allow a user "pd" to access the database "pd" from anywhere on the network.
