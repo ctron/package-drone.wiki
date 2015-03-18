@@ -8,7 +8,7 @@ It is a good idea to give the installation a dedicated (non-root) user.
 
 # Starting the server
 
-*Note*: Before 0.0.6 there are no SysV, Upstart, SystemD or other startup scripts (see [issue #9](https://github.com/ctron/package-drone/issues/9)). However these startup script come with the RPM and DEB packages. But are still checked into the repository and can be found there.
+*Note*: Before 0.0.6 there are no SysV, Upstart, systemd or other startup scripts (see [issue #9](https://github.com/ctron/package-drone/issues/9)). However these startup script come with the RPM and DEB packages. But are still checked into the repository and can be found there.
 
 Change into the directory that was just unzipped and start the server by executing:
 
