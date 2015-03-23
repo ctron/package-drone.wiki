@@ -21,9 +21,13 @@ Under the heading "CONNECTIONS AND AUTHENTICATION" uncomment the line which read
 
     # listen_addresses = 'localhost'
 
-and change it that way
+and change it that way (if package drone is running on the same server):
 
-    listen_addresses = '*'
+    listen_addresses = 'localhost'
+
+otherwise:
+
+    listen_address = '*'
 
 ### pg_hba.conf
 
