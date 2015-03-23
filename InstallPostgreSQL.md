@@ -4,6 +4,10 @@ Internally, JPA using Eclipse Link, and Gemini JPA is used. This requires the us
 
 To learn more how to install PostgreSQL, have a look at the [PostgreSQL wiki](https://wiki.postgresql.org/wiki/Detailed_installation_guides). This guide assumes that PostgreSQL is installed as is on a standard Linux installation.
 
+> *Note:*
+> Although older versions, before 9.2, also work, they do have problems handling BLOBs.
+> There is is recommended to run Package Drone at least with PostgreSQL 9.3
+
 ## PostgreSQL config files
 
 To enable the JDBC driver access to the PostgreSQL server, access via TCP has to be allowed. This can be restricted by user and host (network).
