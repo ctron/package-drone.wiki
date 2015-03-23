@@ -14,4 +14,4 @@ Postgres has an odd way to handle BLOBs. With JDBC you have a Blob type, which c
 
 Adding a new database to the setup costs time. Time is money. Money is rare.
 
-Currently we are using Package Drone with Maria DB, so that works for us. If you want a different database you can still contribute :smile:
+Currently we are using Package Drone with MySQL/Maria DB and PostgreSQL, so that works for us. If you want a different database you can still contribute :wink: 
