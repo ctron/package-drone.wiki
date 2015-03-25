@@ -1,0 +1,1 @@
+This page is about the file system BLOB store which will appear in Package Drone 0.6.0
