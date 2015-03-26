@@ -6,6 +6,8 @@ Package Drone is partly written in Java 8 and it does use Java 8 features and AP
 
 Starting with Package Drone 0.5.0 the situation has improved. Thanks to help from @CptMauli there is now support for PostgreSQL. However, PostgreSQL suffers from the same problem that MySQL does. Reading out a BLOB from the database fills the memory on the client side and may cause "out of memory" situations.
 
+See also [[File system BLOB store]]
+
 # Why not database ABC?
 
 Adding a new database to the setup costs time. Time is money. Money is rare.
