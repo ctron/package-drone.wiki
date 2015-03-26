@@ -1,6 +1,6 @@
 # Why Java 8?
 
-Package Drone is partly written in Java 8 and it does use Java 8 features and APIs. Why? Well because this was some motivation to create this project, to try out Java 8 in a more productive scenario. Because it is cool and we can ;-)
+Package Drone is partly written in Java 8 and it does use Java 8 features and APIs. Why? Well because this was some motivation to create this project, to try out Java 8 in a more productive scenario. In short: because it is cool and we can :wink: 
 
 # What about PostgreSQL?
 
