@@ -1,4 +1,6 @@
-This is a modified version of the [Eclipse Foundation CLA](https://www.eclipse.org/legal/CLA.html).
+This is a modified version of the [Eclipse Foundation CLA](https://www.eclipse.org/legal/CLA.html). It intention is to guarantee that people submitting content (mostly source code) to the Package Drone project are allowed to do so and that the submitted content can be used by the Package Drone project, its maintainers and users, under the Package Drone license, the EPL (Eclipse Public License). The current main development is lead by authors working for IBH SYSTEMS GmbH, therefore this company plays a role in the following CLA. However this CLA also should ensure that, once the project is accepted as an Eclipse project (see [project proposal](https://projects.eclipse.org/proposals/package-drone)), there is a legal transition from IBH SYSTEMS GmbH to the Eclipse Foundation.
+
+***
 
 Thank you for your interest in Package Drone, a project managed by IBH SYSTEMS GmbH ("IBH SYSTEMS"). In order for You (as defined below) to make intellectual property Contributions (as defined below) now or in the future to Package Drone, You must agree to this Contributor License Agreement ("CLA"). If You have any questions about this agreement, licensing, or anything related to intellectual property regarding Package Drone, please send an email to jens.reimann@ibh-systems.com.
 
@@ -10,18 +12,14 @@ This agreement applies to all Contributions You Submit.
 
 This CLA, and the license(s) associated with Package Drone You are contributing to, provides a license to Your Contributions to IBH SYSTEMS GmbH, the Package Drone project and downstream consumers, but You still own Your Contributions, and except for the licenses provided for in this CLA, You reserve all right, title and interest in Your Contributions.
 
---->>> continue
+IBH SYSTEMS and the Package Drone project requires that each Contribution You Submit now or in the future to comply with the following four commitments. 
 
-The Eclipse Foundation requires that each Contribution You Submit now or in the future to comply with the following four commitments. To confirm that You have read and agreed to each, please click on the box beside each one.
+* You will only Submit Contributions where You have authored 100% of the content.
+* You will only Submit Contributions to which You have the necessary rights. This means that if You are employed You have received the necessary permissions from Your employer to make the Contributions.
+Whatever content You Contribute will be provided under the license(s) associated with the Package Drone project You are contributing to. You can see the license(s), or find links to the license(s) in the notices and file headers for the project.
+* You understand and agree that Package Drone and Your contributions are public, and that a record of the contribution (including all personal information You submit with it, including Your sign-off) is maintained indefinitely and may be redistributed consistent with the license(s) involved.
+* You will promptly notify IBH SYSTEMS or the Package Drone project if You become aware of any facts or circumstances that would make these commitments inaccurate in any way. To do so, please send an email to jens.reimann@ibh-systems.com.
 
-You will only Submit Contributions where You have authored 100% of the content.
-You will only Submit Contributions to which You have the necessary rights. This means that if You are employed You have received the necessary permissions from Your employer to make the Contributions.
-Whatever content You Contribute will be provided under the license(s) associated with the particular Eclipse Foundation project You are contributing to. You can see the license(s), or find links to the license(s) in the notices and file headers for the project.
-You understand and agree that Eclipse projects and Your contributions are public, and that a record of the contribution (including all personal information You submit with it, including Your sign-off) is maintained indefinitely and may be redistributed consistent with the license(s) involved.
-You will promptly notify the Eclipse Foundation if You become aware of any facts or circumstances that would make these commitments inaccurate in any way. To do so, please send an email to license@eclipse.org.
-
-If You think an Eclipse Foundation project could make use of content which You did not author, please talk to a committer on that Eclipse Foundation project. If they like Your idea, they will know the process to get it included.
-
-The Eclipse Foundation takes intellectual property very seriously, so we are going to ask You to re-confirm this CLA every three	years.
+If You think an Package Drone could make use of content which You did not author, please talk to a committer of Package Drone. If they like Your idea, they will know the process to get it included.
 
 You represent that the information provided below is accurate.
