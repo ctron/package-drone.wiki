@@ -22,4 +22,23 @@ Whatever content You Contribute will be provided under the license(s) associated
 
 If You think an Package Drone could make use of content which You did not author, please talk to a committer of Package Drone. If they like Your idea, they will know the process to get it included.
 
+
+***
+
 You represent that the information provided below is accurate.
+
+**E-Mail Address:**
+
+
+**Legal Name:**
+
+
+**Employer:**
+
+
+**Mailing Address:**
+
+
+**Date / City / Signature:**
+
+***
