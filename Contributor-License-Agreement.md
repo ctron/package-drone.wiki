@@ -1,5 +1,7 @@
 This is a modified version of the [Eclipse Foundation CLA](https://www.eclipse.org/legal/CLA.html). It intention is to guarantee that people submitting content (mostly source code) to the Package Drone project are allowed to do so and that the submitted content can be used by the Package Drone project, its maintainers and users, under the Package Drone license, the EPL (Eclipse Public License). The current main development is lead by authors working for IBH SYSTEMS GmbH, therefore this company plays a role in the following CLA. However this CLA also should ensure that, once the project is accepted as an Eclipse project (see [project proposal](https://projects.eclipse.org/proposals/package-drone)), there is a legal transition from IBH SYSTEMS GmbH to the Eclipse Foundation.
 
+Now why is all that information required? Why is it required in printed form? Because its legal stuff, and sadly, as a small project, we don't have the resources to provide a nice electronic CLA system.
+
 ***
 
 Thank you for your interest in Package Drone, a project managed by IBH SYSTEMS GmbH ("IBH SYSTEMS"). In order for You (as defined below) to make intellectual property Contributions (as defined below) now or in the future to Package Drone, You must agree to this Contributor License Agreement ("CLA"). If You have any questions about this agreement, licensing, or anything related to intellectual property regarding Package Drone, please send an email to jens.reimann@ibh-systems.com.
