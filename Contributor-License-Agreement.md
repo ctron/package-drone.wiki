@@ -8,9 +8,9 @@ As used in this CLA: (i) “You" (or "Your") shall mean the entity that is makin
 
 This agreement applies to all Contributions You Submit. 
 
--->> continue
+This CLA, and the license(s) associated with Package Drone You are contributing to, provides a license to Your Contributions to IBH SYSTEMS GmbH, the Package Drone project and downstream consumers, but You still own Your Contributions, and except for the licenses provided for in this CLA, You reserve all right, title and interest in Your Contributions.
 
-This CLA, and the license(s) associated with the particular Eclipse Foundation projects You are contributing to, provides a license to Your Contributions to the Eclipse Foundation and downstream consumers, but You still own Your Contributions, and except for the licenses provided for in this CLA, You reserve all right, title and interest in Your Contributions.
+--->>> continue
 
 The Eclipse Foundation requires that each Contribution You Submit now or in the future to comply with the following four commitments. To confirm that You have read and agreed to each, please click on the box beside each one.
 
