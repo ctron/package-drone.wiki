@@ -1,0 +1,1 @@
+Under certain circumstances it might happen that the JPA persistence unit is not present.
