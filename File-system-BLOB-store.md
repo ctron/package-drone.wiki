@@ -41,3 +41,9 @@ This way also a relocation to a file location of a different Package Drone insta
 Backing up you installation get a bit more tricky once the file system layer has been activated. Because beside the database it is now required to also back up the file system storage. The file system overlay is not a cache for quicker access, but a requirement since it will be the only location where the BLOBs are stored, once activated.
 
 It is possible to export and import the channels, using the functions of Package Drone. However this also does not back up the full database, but only the channels (and not the user base, configuration or deploy keys).
+
+# How to activate it
+
+Go to "System" -> "Storage" in the main menu. On the right side there is a box labeled "File system BLOB store". Enter the file system directory into the entry field and press the "Convert" button.
+
+If the box is already labeled "Relocate file storage", then the BLOB store was already converted.
