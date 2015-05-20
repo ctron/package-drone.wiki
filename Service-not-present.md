@@ -16,10 +16,13 @@ So after some upgrades it seems that the OSGi Configuration Admin service is not
 
 The reason for this is still unknown and under investigation. However there is an easy for that.
 
-It is required to start the server instance manually with the parameter `-clean`:
+It is required to start the server instance manually with the parameter `-clean`.
 
-```bash
+If you are using the CentOS 6 RPM:
+
+```Shell
 /etc/init.d/package-drone-server stop  # or whatever startup service you use
-/usr/lib/package-drone-server/instance/server -clean
+su - pdrone -s /bin/bash -c "/usr/lib/package-drone-server/instance/server -clean"
+# Wait for the OSGi prompt and press Ctrl-C
 /etc/init.d/package-drone-server start  # or whatever startup service you use
 ```
