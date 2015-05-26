@@ -9,4 +9,6 @@ The idea should be to filter artifacts for various operations, like generating f
 
 # Suggestion #1
 
+Use plain approach ...
+
 `mvn:groupId = "groupId" and empty osgi:version`
