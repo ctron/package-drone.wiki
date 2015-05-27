@@ -1,12 +1,12 @@
 # Install Database
 
-Since we have now preliminary support for postgres, the installation for the databases is in its own pages:
+**Note:** It is recommended to use PostgreSQL as a database backend.
+
+The installation for the databases is in its own pages:
 * [Install MariaDB/MySQL](https://github.com/ctron/package-drone/wiki/InstallMariaDB)
 * [Install PostgreSQL](https://github.com/ctron/package-drone/wiki/InstallPostgreSQL)
 
 # Login in as "admin"
-
-**Note**: Before version 0.0.8, this step was not necessary since there was no authentication system.
 
 Direct your browser to <http://localhost:8080/>. Unless the database connection is already configured, this will always redirect to you the setup page. It will explain you in short detail what has to be done in order to setup up your package drone instance. The following sections describe it in more detail.
 
@@ -21,7 +21,7 @@ The password of the admin user is created when the system starts up. It is print
 
 # Configure the database connection
 
-Select the JDBC driver you which to use (at the moment this is only MySQL, unless you added a different OSGi capable JDBC driver).
+Select the JDBC driver you which to use.
 
 Enter the database URI, username and password and save the information. For this example the database URI would be `jdbc:mysql://localhost/pd` (if you are using postgresql, this would be `jdbc:postgresql://localhost/pd`).
 
@@ -39,7 +39,7 @@ If you need to create of upgrade the database structure you will get an button f
 
 Since version 0.0.8, Package Drone can send out e-mails. In order to trigger a password reset, or verify the e-mail of a user who is registering with package drone.
 
-In order to do this, package drone needs an SMTP server which actually delivers those e-mails. This can be any SMTP server, either local or remote. However the mail server must allow you to relay messages, not all SMPT server configurations allow this.
+In order to do this, package drone needs an SMTP server which actually delivers those e-mails. This can be any SMTP server, either local or remote. However the mail server must allow you to relay messages, not all SMTP server configurations allow this.
 
 After setting up the database link, go to "Administration" -> "Mail" and enter your SMTP connectivity information (host, username, password, etc...). When the service is configured, you can also try and send a test mail.
 
