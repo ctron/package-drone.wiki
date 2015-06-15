@@ -1,6 +1,6 @@
 I would like to start a proposal page for a query language in Package Drone.
 
-The idea should be to filter artifacts for various operations, like generating features. So that instead of adding all OSGi bundles of a channel only a selected/filtered set of bundles is added. The query language should be:
+The idea should be to filter artifacts for various operations, like generating features or for an extended cleanup aspect with more grouping and sorting options. So that instead of adding all OSGi bundles of a channel only a selected/filtered set of bundles is added. The query language should be:
 
 * Easy to understand
 * Easy to write
