@@ -1,6 +1,7 @@
 In order to work on Package Drone you will need to:
 
 * Install Eclipse 4.4 (Luna)
+* If you installed the standard edition, you have to ensure that the feature "_Eclipse Plug-in Development Environment_" of the category "_Eclipse Plugin Development Tools_" is installed.
 * Clone <https://github.com/ctron/package-drone>
 * Import all projects using Eclipse Git
 * Run `ant -f build.ant` in project `runtime`
