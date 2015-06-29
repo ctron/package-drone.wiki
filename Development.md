@@ -1,3 +1,11 @@
+# Eclipse Mars
+
+While the installation instructions with Eclipse Luna should still be working with Eclipse Mars, there is a new setup way using Eclipse Oomph and the Eclipse Installer.
+
+In the repository there is a file called [de.dentrassi.pm.oomph/PackageDrone.setup](https://raw.githubusercontent.com/ctron/package-drone/master/de.dentrassi.pm.oomph/PackageDrone.setup) which can be added to the Eclipse Oomph installer and automatically install an an Eclipse IDE, check out the source code, install all necessary plugins, import the projects and set up the target platform.
+
+# Eclipse Luna
+
 In order to work on Package Drone you will need to:
 
 * Install Eclipse 4.4 (Luna)
