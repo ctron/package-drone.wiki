@@ -87,6 +87,8 @@ If you deploy the source attachments with you OSGi bundles, then Package Drone w
 
 This will not only import the bundle JAR and create a P2 repository, but also convert the Maven source attachment directly into an Eclipse Source bundle.
 
+**Note:** The artifact will be imported into the channel. But if the artifact is not an OSGi bundle, it will not show up in a OSGi based repositories (like P2 or R5).
+
 ## Create an APT repository
 
 * Create a new channel
