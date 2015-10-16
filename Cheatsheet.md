@@ -87,6 +87,12 @@ If you deploy the source attachments with you OSGi bundles, then Package Drone w
 
 This will not only import the bundle JAR and create a P2 repository, but also convert the Maven source attachment directly into an Eclipse Source bundle.
 
+If you want the bundle/plugin to appear in the Eclipse Software Dialog, you will need to create a generated feature:
+* Press "Add artifact" in the channel
+* Select "P2 Feature Generator"
+* Enter at least the ID and version
+* Press "Create"
+
 **Note:** The artifact will be imported into the channel. But if the artifact is not an OSGi bundle, it will not show up in a OSGi based repositories (like P2 or R5).
 
 ## Create an APT repository
@@ -98,7 +104,7 @@ This will not only import the bundle JAR and create a P2 repository, but also co
  * Debian
  * APT Repository
 * Upload the ".deb" files to this channel
-* Configure APT to use `deb http://yourserver:8080/apt/<channel-id> stable main`
+* Configure APT to use `deb http://yourserver:8080/apt/<channel-id> stable main` or `deb http://yourserver:8080/apt/<channel-name> stable main`
 
 ## Access P2 repository ZIP
 
@@ -108,7 +114,7 @@ This will not only import the bundle JAR and create a P2 repository, but also co
  * Hasher
 * Configure Maven Tycho to deploy the P2 repository zip to that channel
 * Access the zipped P2 repository
- * By artifact ID: http://yourserver:8080/unzip/artifact/<artifactId>
+ * By artifact ID: http://yourserver:8080/unzip/artifact/<channelIdOrName>/<artifactId>
  * Newest artifact by name: http://yourserver:8080/unzip/newestByName/<channelIdOrName>/<name>
  * Newest artifact: http://yourserver:8080/unzip/newest/<channelIdOrName>
 
