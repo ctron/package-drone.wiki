@@ -31,6 +31,12 @@ Assuming your artifact has the ID `8e196cf8-35a5-431d-b0df-85c3e65d1fa0`, and th
 http://yourserver/unzip/artifact/8e196cf8-35a5-431d-b0df-85c3e65d1fa0/META-INF/MANIFEST.MF
 ```
 
+With Package Drone 0.11.0 the URL for the artifact access will change since artifacts IDs are no longer globally unique. Therefore the channel ID has to be added to the URL:
+
+```
+http://yourserver/unzip/artifact/channel1/8e196cf8-35a5-431d-b0df-85c3e65d1fa0/META-INF/MANIFEST.MF
+```
+
 ## Newest
 
 This searches the provided channel and looks for the newest (last uploaded) artifact and tries to locate the file in this.
