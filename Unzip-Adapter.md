@@ -51,7 +51,7 @@ http://yourserver/unzip/newest/channel1/META-INF/MANIFEST.MF
 
 ## Newest ZIP
 
-This works like `newest` but only considers artifacts which appear to be a ZIP file. This is either the extension `.zip` on the arifact name, or the mime type `application/zip` detected by the Mime Channel Aspect.
+This works like `newest` but only considers artifacts which appear to be a ZIP file. This is either the extension `.zip` on the arifact name, or the mime type `application/zip` detected by the Mime Channel Aspect. The type name is `newestZip`.
 
 ## Newest by name
 
