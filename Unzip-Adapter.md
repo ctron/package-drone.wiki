@@ -1,5 +1,7 @@
 This is a short introduction to the "Unzip Adapter".
 
+Also see the more detailed documentation at http://doc.packagedrone.org/book/unzip_adapter.xhtml
+
 In short it allows one to access files from inside an artifact which is a ZIP file. The URL is constructed in a way, so that it is transparent for the caller that this file actually is inside a ZIP file.
 
 # URL
