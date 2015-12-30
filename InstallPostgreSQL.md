@@ -1,3 +1,5 @@
+**Note:** This is outdated! Recent releases of Package Drone do not use any SQL database anymore.
+
 # Install PostgreSQL
 
 Internally, JPA using Eclipse Link, and Gemini JPA is used. This requires the use of the OSGi DataSourceFactory specification, which is included in the newest version of the PostgreSQL JDBC driver.
