@@ -1,3 +1,5 @@
+**Note:** This is outdated! Recent releases of Package Drone do not use any SQL database anymore.
+
 # Install MariaDB/MySQL
 
 Internally JPA using Eclipse Link and Gemini JPA is used. This requires the use of the OSGi DataSourceFactory specification, which is provided by Gemini DBAccess and easily allows the use of MySQL using its JDBC connector.
