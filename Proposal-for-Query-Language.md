@@ -12,3 +12,9 @@ The idea should be to filter artifacts for various operations, like generating f
 Use plain approach ...
 
 `mvn:groupId = "groupId" and empty osgi:version`
+
+# Suggestion #2
+
+@see: https://wiki.eclipse.org/Equinox/p2/Query_Language_for_p2
+
+Not that it's the ultimate solution but maybe a starting point for exploring the problem space.
