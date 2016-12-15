@@ -135,5 +135,6 @@ So the difference to the Unzip Adapter is that the artifacts are available for a
  * OSGi
  * P2 Meta Data
  * P2 Repository
+ * P2 Unzip Generator
 * Upload the zipped P2 repository (using maven, manually or import)
 * Consume the repository from the URL `http://yourserver:8080/p2/<channel-id>`
